@@ -26,4 +26,4 @@ end
 ```
 3.Verify that full_name.split is the same as alphabetical_name.split(’, ’).reverse.
 ```
-https://drive.google.com/open?id=1wzlXcxIxn9SK3-QftMX4fU5N1bdWLCXf
+https://drive.google.com/open?id=17BY9ZSNw3G2P0sOe-LW5Mm_nPFfdSbGJ
