@@ -9,4 +9,4 @@ https://drive.google.com/open?id=1iOrUyAenSntXyW5G9S_URwAnR025iD7C
 3.Using image_tag, add kitten.jpg to the Home page, as shown in Figure 5.4.
 ```
 https://drive.google.com/open?id=1cuLDoK0r9vtRatO_FQzxCqbutFttmM5Y
-ttps://drive.google.com/open?id=1LOJvcn-KNjux-MOf4TPyFyDlYvDq_gy0
+https://drive.google.com/open?id=1LOJvcn-KNjux-MOf4TPyFyDlYvDq_gy0
