@@ -2,5 +2,5 @@
 2.Confirm that ApplicationRecord inherits from ActiveRecord::Base.
 ```
 All answers is in the same print
-https://drive.google.com/open?id=1UNpjOZD_qzSUIoZICrae-GdAEUnLzm_4
+https://drive.google.com/open?id=1tVZ04UWlFMcfOu9qQnYED1F90OdAhNFu
 ```
