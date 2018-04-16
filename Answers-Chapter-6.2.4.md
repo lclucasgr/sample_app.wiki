@@ -8,3 +8,4 @@ https://drive.google.com/open?id=1vRnYHD2XLbOWYuYJf0ZCc0v8n_OFuXb9
 ```
 3.Add foo@bar..com to the list of addresses at Rubular, and confirm that the regex shown in Listing 6.23 matches all the valid addresses and none of the invalid ones.
 ```
+https://drive.google.com/open?id=1Za7HbmDbGdPL59ekV84b8or1lFF-cWgM
