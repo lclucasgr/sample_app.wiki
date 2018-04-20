@@ -8,3 +8,7 @@ The code of the picture 7.1.2 allow manipulate to picture's size
 ```
 3.The options hash used in the previous exercise is still commonly used, but as of Ruby 2.0 we can use keyword arguments instead. Confirm that the code in Listing 7.13 can be used in place of Listing 7.12. What are the diffs between the two?
 ```
+Yes, the code in Listing 7.13 can be used in place of the code in Listing 7.12
+The diffs between code 7.12, and 7.13
+7.12 - The code allow manipulate to picture size
+7.13 - The code allow change to picture size
