@@ -1,7 +1,9 @@
 1.What is the difference between GET login_path and POST login_path?
 ```
-GET login_path is to receive the login data
-POST login_path is to send the login data
+GET login_path is to load the login form e to back to login form if the datas from form sended it isn't according with datas from database
+
+POST login_path is for send the login form datas. If the datas from form it is according with the registers from database, the session will be created and the user will be forwarded per this route
+
 ```
 2.By piping the results of rails routes to grep, list all the routes associated with the Users resource. Do the same for Sessions. How many routes does each resource have? Hint: Refer to the section on grep in Learn Enough Command Line to Be Dangerous.
 ```
