@@ -4,5 +4,5 @@ https://drive.google.com/open?id=1BWpShuv8vqwhOkUl5f4amSLKUvJyYckA
 ```
 2.In a Rails console, create a session hash with key :user_id. By following the steps in Listing 8.17, confirm that the ||= operator works as required.
 ```
-https://drive.google.com/open?id=1O2TjqAN8NAVtIrxW6JDotQGuT_ZjQtAf
+https://drive.google.com/open?id=1I9Iko4Ex1tNSzz4g9CMzdX1-zdAwbyUk
 ```
