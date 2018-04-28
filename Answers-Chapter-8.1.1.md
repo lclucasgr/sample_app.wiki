@@ -7,5 +7,7 @@ POST login_path is for send the login form datas. If the datas from form it is a
 ```
 2.By piping the results of rails routes to grep, list all the routes associated with the Users resource. Do the same for Sessions. How many routes does each resource have? Hint: Refer to the section on grep in Learn Enough Command Line to Be Dangerous.
 ```
-
+https://drive.google.com/open?id=13R4wcb0poOUKziAkbzUcHwd6-WmpEUeF
+https://drive.google.com/open?id=1axNGt9jgHc3YQwWedbZ9dDxC9qsBdr4c
+https://drive.google.com/open?id=1NX2W0YAZmXc-Pfo5ILXiEDFwHtasKjYZ
 ```
