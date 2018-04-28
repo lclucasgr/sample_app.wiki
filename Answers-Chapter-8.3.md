@@ -3,7 +3,7 @@
 https://drive.google.com/open?id=1x8xc8256VAZSRncJAg35CdAbFOBGO-4z - before to logout
 https://drive.google.com/open?id=18sGIPtwJgAwRPgO2ZBylsUl0SyyHSExr - after to logout
 
-The logout link is working perfectly. When the session is destroyed the link "users" desappear of the Navbar and the Account link is replaced by link of login 
+The logout link is working perfectly. When the session is destroyed the link "users" disappear of the Navbar and the Account link is replaced by link of "login" 
 ```
 2.By checking the site cookies, confirm that the session is correctly removed after logging out.
 ```
