@@ -7,5 +7,5 @@ The logout link is working perfectly. When the session is destroyed the link "us
 ```
 2.By checking the site cookies, confirm that the session is correctly removed after logging out.
 ```
-
+The session is deleted correctly after to logout
 ```
