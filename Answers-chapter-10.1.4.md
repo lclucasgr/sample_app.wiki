@@ -6,5 +6,6 @@ https://drive.google.com/open?id=1Pkh44VWnXdGCIER9y_Y7QYKT2k0VSBpB - After updat
 ```
 2.What happens when you change the email address to one without an associated Gravatar?
 ```
-https://drive.google.com/open?id=1n7-Qre3YYe04XnOL03W4U4VHX595v1go
+https://drive.google.com/open?id=1LQu7ddhoUYDtd1ygLzx9b9sxRDx8Am4K - Before update email
+https://drive.google.com/open?id=1pQh47HDL2MihYriMzhd9erRr331W2PX6 - After update email
 ```
