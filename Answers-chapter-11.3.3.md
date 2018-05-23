@@ -3,4 +3,9 @@
 ![Image](https://drive.google.com/uc?export=view&id=1ZVrOmaotb5HsZhwzQNSwIg6uatRR8HdN)
 ```
 2.Right now all users are displayed on the user index page at /users and are visible via the URL /users/:id, but it makes sense to show users only if they are activated. Arrange for this behavior by filling in the template shown in Listing 11.40.9 (This uses the Active Record where method, which we’ll learn more about in Section 13.3.3.)
-To test the code in the previous exercise, write integration tests for both /users and /users/:id.
+```
+
+```
+3.To test the code in the previous exercise, write integration tests for both /users and /users/:id.
+```
+```
