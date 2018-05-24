@@ -1,7 +1,7 @@
 1.Preview the email templates in your browser. What do the Date fields read for your previews?
-```
 
-```
+[Image](https://drive.google.com/uc?export=view&id=1Ikn--G1zZv7fxMBNjmmoI_8xyqYNXT-Q)
+
 2.Submit a valid email address to the new password reset form. What is the content of the generated email in the server log?
 ```
 Sent mail to lclucasgr@gmail.com (8.8ms)
