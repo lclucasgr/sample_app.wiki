@@ -1,3 +1,8 @@
+1.Preview the email templates in your browser. What do the Date fields read for your previews?
+```
+
+```
+2.Submit a valid email address to the new password reset form. What is the content of the generated email in the server log?
 ```
 Sent mail to lclucasgr@gmail.com (8.8ms)
 Date: Thu, 24 May 2018 16:11:18 -0300
@@ -55,3 +60,12 @@ your password will stay as it is.
 </p>
   </body>
 </html>
+
+----==_mimepart_5b070e56cbf47_f2c1e66bc070251--
+
+Redirected to http://localhost:3000/
+
+```
+3.At the console, find the user object corresponding to the email address from the previous exercise and verify that it has valid reset_digest and reset_sent_at attributes.
+
+[Image](https://drive.google.com/uc?export=view&id=1LrqNQ2_VUlvS0vYwtkqmvieot3cH-XbZ)
