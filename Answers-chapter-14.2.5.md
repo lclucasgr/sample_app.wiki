@@ -1,6 +1,8 @@
 1.Unfollow and refollow /users/2 through the web. Did it work?
 
-[Image](https://drive.google.com/uc?export=view&id=)
+[Unfollow](https://drive.google.com/uc?export=view&id=1Ut8VLVOWytku8iOGDnA4AGULvGfhwCPo)
+
+[follow](https://drive.google.com/uc?export=view&id=1mppefF6twSJmvtfOG4zRSqzg13BDTiUG)
 
 
 2.According to the server log, which templates are rendered in each case?
