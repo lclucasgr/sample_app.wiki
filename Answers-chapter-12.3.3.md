@@ -19,3 +19,5 @@ end
 
 
 4.Add a line to Listing 12.18 to test for the clearing of the reset digest in the previous exercise. Hint: Combine assert_nil (first seen in Listing 9.25) with user.reload (Listing 11.33) to test the reset_digest attribute directly.
+
+158UcWZpVeXuktssRU-PNtK5IO3OJ7gas
