@@ -13,3 +13,5 @@
 [profile](https://drive.google.com/uc?export=view&id=199NVFOJ41RBtmKgjzUTsWJQR6Gd4iabv)
 
 3.Write tests for the stats on the Home page. Hint: Add to the test in Listing 13.28. Why don’t we also have to test the stats on the profile page
+
+[Image](https://drive.google.com/uc?export=view&id=1EAj97HC93h6LqBiehovueadWl2wlH2SI)
